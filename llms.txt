@@ -11,7 +11,7 @@
 
 ## Leistungen
 
-- [Unterhaltsreinigung](https://www.cleancare-service.de/leistungen/unterhaltsreinigung): Der feste Rhythmus, der ein Objekt in Betrieb hält. Üblicher Takt: täglich bis wöchentlich.
+- [Unterhaltsreinigung](https://www.cleancare-service.de/leistungen/unterhaltsreinigung): Regelmäßige Reinigung mit einem Team, das Ihr Objekt kennt. Üblicher Takt: täglich bis wöchentlich.
 - [Treppenhausreinigung](https://www.cleancare-service.de/leistungen/treppenhausreinigung): Der erste Eindruck eines Hauses, jede Woche neu. Üblicher Takt: wöchentlich bis 14-täglich.
 - [Glas- und Fensterreinigung](https://www.cleancare-service.de/leistungen/glas-und-fensterreinigung): Rahmen und Falz gehören dazu, nicht nur die Scheibe. Üblicher Takt: monatlich bis halbjährlich.
 - [Grundreinigung](https://www.cleancare-service.de/leistungen/grundreinigung): Einmal alles, was der Alltag nicht erreicht. Üblicher Takt: ein- bis zweimal jährlich.
@@ -26,6 +26,10 @@
 
 Kerngebiet: Seevetal, Hamburg, Landkreis Harburg, Lüneburg, Winsen (Luhe), Buchholz in der Nordheide. Auf Anfrage auch: Heidekreis (Soltau, Schneverdingen), Uelzen, Stormarn (Reinbek, Bad Oldesloe), Norderstedt und Segeberg, Stade. Übersicht: https://www.cleancare-service.de/#einsatzgebiet
 
+## Arbeitsweise
+
+- [So arbeiten wir](https://www.cleancare-service.de/so-arbeiten-wir): Stammteams, Vertretung, Rückmeldungen, Einsatzplanung und der Umgang mit Arbeitsmitteln.
+
 ## Preise
 
 Es gibt keine Pauschal- oder Quadratmeterpreise. Ein Angebot entsteht nach einer Besichtigung des Objekts auf Grundlage von Fläche, Nutzungsart, Rhythmus und Ausstattung.
@@ -34,11 +38,23 @@ Es gibt keine Pauschal- oder Quadratmeterpreise. Ein Angebot entsteht nach einer
 
 ### Was kostet die Gebäudereinigung bei CleanCare?
 
-Es gibt keinen Pauschalpreis, weil kein Objekt dem anderen gleicht. Die Kalkulation entsteht aus den Flächen, ihrer Nutzung, dem gewünschten Rhythmus und der Ausstattung vor Ort. Deshalb kommen wir vorbei, sehen uns das Objekt an und erstellen danach ein individuelles Angebot.
+Der Preis richtet sich nach Fläche, Nutzung und Reinigungshäufigkeit. Wir kalkulieren Personal, Zeit und Arbeitsmittel so, dass der vereinbarte Umfang verlässlich machbar ist. Nach der Besichtigung erhalten Sie ein individuelles Angebot.
+
+### Kommen immer dieselben Reinigungskräfte?
+
+Bei der regelmäßigen Unterhaltsreinigung setzen wir möglichst dieselben Reinigungskräfte ein. So kennt Ihr Team Ihre Räume und Abläufe. Für Urlaub oder Krankheit planen wir nach Möglichkeit eine eingearbeitete Vertretung ein.
+
+### Was passiert, wenn dem Team vor Ort etwas auffällt?
+
+Wenn uns vor Ort etwas auffällt, sprechen wir es an. Zusätzliche Arbeiten und mögliche Kosten stimmen wir vorher mit Ihnen ab.
+
+### An wen wende ich mich, wenn etwas nicht passt?
+
+Melden Sie sich direkt bei Ihrer Ansprechperson. Wir klären, was passiert ist, und besprechen mit Ihnen, wie wir es korrigieren können.
 
 ### In welchem Gebiet ist CleanCare im Einsatz?
 
-Der Sitz ist in Seevetal. Betreut werden Objekte in Seevetal, im Landkreis Harburg und in Hamburg sowie in Niedersachsen und Schleswig-Holstein. Ob Ihr Objekt im Einsatzgebiet liegt, klären wir am schnellsten telefonisch.
+Von Seevetal aus betreuen wir Objekte in Hamburg, Schleswig-Holstein und Nordniedersachsen, darunter im Landkreis Harburg. Ob wir an Ihrem Standort reinigen können, klären wir gerne telefonisch.
 
 ### Wie läuft eine Anfrage ab?
 
@@ -46,7 +62,15 @@ In drei Schritten. Sie nehmen Kontakt auf und beschreiben kurz, worum es geht. A
 
 ### Warum ist eine Besichtigung nötig?
 
-Weil sich der Aufwand erst im Objekt zeigt. Bodenbeläge, Verkehrsaufkommen, Sanitäranzahl, Zugänge und Glasflächen entscheiden über Zeit und Verfahren. Ohne diesen Termin wäre jedes Angebot geraten — und Nachverhandlungen wären vorprogrammiert.
+Vor Ort sehen wir, welche Flächen, Oberflächen und Bereiche besondere Aufmerksamkeit brauchen. Gemeinsam legen wir fest, was wie oft gereinigt wird und welche Zeiten passen. Daraus ergeben sich das Leistungsverzeichnis und das Angebot.
+
+### Können Sie außerhalb unserer Öffnungszeiten reinigen?
+
+Je nach Objekt, Personalplanung und Standort können wir passende Zeiten außerhalb Ihrer Öffnungszeiten vereinbaren. Nennen Sie uns gern Ihre Wunschzeiten.
+
+### Wie schnell können Sie starten?
+
+Das hängt vom Standort, vom Reinigungsumfang und von den gewünschten Zeiten ab. Nach einer kurzen Abstimmung sagen wir Ihnen, wann ein Start möglich ist.
 
 ### Welche Objekte betreut CleanCare?
 
@@ -55,6 +79,10 @@ Gewerblich genutzte Immobilien: Büros und Verwaltungsgebäude, Praxen, Kanzleie
 ### Werden die Hygieneartikel mit aufgefüllt?
 
 Ja. Der Hygieneartikelservice ist Teil des Reinigungskonzepts: Seife, Papierhandtücher und Toilettenpapier werden im Rahmen der Unterhaltsreinigung nachgefüllt, ohne dass Sie den Bestand im Blick behalten müssen.
+
+### Wie wählen Sie Reinigungsmittel und Verfahren aus?
+
+Wir wählen das Mittel und das Verfahren passend zur Oberfläche und zu den Hygieneanforderungen. Außenglas können wir auf Wunsch mit Reinwasser reinigen, wenn sich das Osmoseverfahren für das Objekt eignet.
 
 ### Seit wann gibt es CleanCare?
 
